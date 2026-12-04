@@ -85,7 +85,7 @@ Day01_MySQL_Basics/
 ├── 03_student_table.sql
 ├── 04_course_table.sql
 ├── 05_constraint_testing.sql
-└── 06_library_database.sql
+└── 06_Session1_MySQL_26PMC136.sql
 ```
 
 ## SQL Files Description
@@ -97,7 +97,7 @@ Day01_MySQL_Basics/
 | `03_student_table.sql`      | Creates the student table with constraints           |
 | `04_course_table.sql`       | Creates the course table                             |
 | `05_constraint_testing.sql` | Tests different database constraints                 |
-| `06_library_database.sql`   | Creates the library database, book and member tables |
+| `06_Session1_MySQL_26PMC136.sql`   | Creates the library database, book and member tables |
 
 ## Practical Verification
 
